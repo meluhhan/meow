@@ -1,0 +1,5 @@
+# Internal notes and design doc: kept local, not for a public repo.
+context.md
+*.pdf
+*.bak*
+.DS_Store

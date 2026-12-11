@@ -1,0 +1,4 @@
+# Captured payloads contain real work emails. Never commit them.
+fixtures/
+/otlpcapture
+data/
